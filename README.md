@@ -5,7 +5,9 @@ Eduardo
 
 Me chamo Eduardo Nunes, tenho 24 anos e sou natural de Santa Catarina. Desenvolvedor Front-End em formação, com foco em HTML, CSS, JavaSript e Pynthon. Busco criar aplicações praticas e evoluir minhas habilidades.
 ---
+## Contato
 
+📧 Email: dudununesvl@gmail.com
 ### 🤖 Linguagens e Tecnologias
 
 <img 
